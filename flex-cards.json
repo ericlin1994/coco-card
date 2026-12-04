@@ -1,0 +1,1914 @@
+{
+  "type": "flex",
+  "altText": "楊可可 Coco Yang｜BeamLink Club 房產俱樂部 台中分部 房產顧問 電子名片",
+  "contents": {
+    "type": "carousel",
+    "contents": [
+      {
+        "type": "bubble",
+        "size": "mega",
+        "styles": {
+          "body": {
+            "backgroundColor": "#1F3A34"
+          },
+          "footer": {
+            "backgroundColor": "#F7F0E6"
+          }
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "整合全台房產產業鏈，打造高淨值人脈圈",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#A3B5AE",
+              "wrap": false,
+              "margin": "none",
+              "align": "center",
+              "gravity": "center"
+            }
+          ],
+          "spacing": "none",
+          "paddingAll": "0px",
+          "backgroundColor": "#1F3A34",
+          "height": "26px",
+          "justifyContent": "center"
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "1 / 7",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#66766F",
+              "wrap": false,
+              "margin": "none",
+              "align": "center"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://coco.cardtaiwan.com/img/icon-line-w1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "LINE 諮詢",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#FFFFFF",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#4E7169",
+                    "endColor": "#22433B"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#63827B",
+                  "action": {
+                    "type": "uri",
+                    "label": "LINE 諮詢",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=line&u=https%3A%2F%2Fline.me%2FR%2Fti%2Fp%2F%40beamlink"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://coco.cardtaiwan.com/img/icon-web-w1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "房價行情",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#FFFFFF",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#435A54",
+                    "endColor": "#182D29"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#596D69",
+                  "action": {
+                    "type": "uri",
+                    "label": "房價行情",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=market&u=https%3A%2F%2Fcoco.cardtaiwan.com%2F%3Fgo%3Dmarket%23market"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://coco.cardtaiwan.com/img/icon-tel-w2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "打電話",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#FFFFFF",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#435A54",
+                    "endColor": "#182D29"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#596D69",
+                  "action": {
+                    "type": "uri",
+                    "label": "打電話",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=tel&u=tel%3A%2B886953793963"
+                  }
+                }
+              ],
+              "spacing": "sm"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://coco.cardtaiwan.com/img/icon-share-w1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "分享名片",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#FFFFFF",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#4E7169",
+                    "endColor": "#22433B"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#63827B",
+                  "action": {
+                    "type": "uri",
+                    "label": "分享名片",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=coco&src=https%3A%2F%2Fcoco.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-04-01&v=2026-12-04-01#share=1&c=coco&src=https%3A%2F%2Fcoco.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-04-01"
+                  }
+                }
+              ],
+              "spacing": "none",
+              "margin": "sm"
+            }
+          ],
+          "spacing": "sm",
+          "paddingAll": "10px"
+        },
+        "hero": {
+          "type": "image",
+          "url": "https://coco.cardtaiwan.com/img/card1-61c0c5c7.jpg",
+          "size": "full",
+          "aspectRatio": "3:4",
+          "aspectMode": "cover",
+          "action": {
+            "type": "uri",
+            "label": "開啟名片",
+            "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=page&u=https%3A%2F%2Fliff.line.me%2F2011946176-bWaAh11u"
+          }
+        }
+      },
+      {
+        "type": "bubble",
+        "size": "mega",
+        "styles": {
+          "body": {
+            "backgroundColor": "#1F3A34"
+          },
+          "footer": {
+            "backgroundColor": "#F7F0E6"
+          }
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "首購族・換屋族・置產族・企業主・海外置產・房產同業",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#A3B5AE",
+              "wrap": false,
+              "margin": "none",
+              "align": "center",
+              "gravity": "center"
+            }
+          ],
+          "spacing": "none",
+          "paddingAll": "0px",
+          "backgroundColor": "#1F3A34",
+          "height": "26px",
+          "justifyContent": "center"
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "2 / 7",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#66766F",
+              "wrap": false,
+              "margin": "none",
+              "align": "center"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://coco.cardtaiwan.com/img/icon-line-w1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "LINE 諮詢",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#FFFFFF",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#4E7169",
+                    "endColor": "#22433B"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#63827B",
+                  "action": {
+                    "type": "uri",
+                    "label": "LINE 諮詢",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=line&u=https%3A%2F%2Fline.me%2FR%2Fti%2Fp%2F%40beamlink"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://coco.cardtaiwan.com/img/icon-web-w1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "房價行情",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#FFFFFF",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#435A54",
+                    "endColor": "#182D29"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#596D69",
+                  "action": {
+                    "type": "uri",
+                    "label": "房價行情",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=market&u=https%3A%2F%2Fcoco.cardtaiwan.com%2F%3Fgo%3Dmarket%23market"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://coco.cardtaiwan.com/img/icon-tel-w2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "打電話",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#FFFFFF",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#435A54",
+                    "endColor": "#182D29"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#596D69",
+                  "action": {
+                    "type": "uri",
+                    "label": "打電話",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=tel&u=tel%3A%2B886953793963"
+                  }
+                }
+              ],
+              "spacing": "sm"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://coco.cardtaiwan.com/img/icon-share-w1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "分享名片",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#FFFFFF",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#4E7169",
+                    "endColor": "#22433B"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#63827B",
+                  "action": {
+                    "type": "uri",
+                    "label": "分享名片",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=coco&src=https%3A%2F%2Fcoco.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-04-01&v=2026-12-04-01#share=1&c=coco&src=https%3A%2F%2Fcoco.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-04-01"
+                  }
+                }
+              ],
+              "spacing": "none",
+              "margin": "sm"
+            }
+          ],
+          "spacing": "sm",
+          "paddingAll": "10px"
+        },
+        "hero": {
+          "type": "image",
+          "url": "https://coco.cardtaiwan.com/img/card2-5c98d788.jpg",
+          "size": "full",
+          "aspectRatio": "3:4",
+          "aspectMode": "cover",
+          "action": {
+            "type": "uri",
+            "label": "開啟名片",
+            "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=page&u=https%3A%2F%2Fliff.line.me%2F2011946176-bWaAh11u"
+          }
+        }
+      },
+      {
+        "type": "bubble",
+        "size": "mega",
+        "styles": {
+          "body": {
+            "backgroundColor": "#1F3A34"
+          },
+          "footer": {
+            "backgroundColor": "#F7F0E6"
+          }
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "房價行情・潛銷物件・房產課程・裝修資金一條龍",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#A3B5AE",
+              "wrap": false,
+              "margin": "none",
+              "align": "center",
+              "gravity": "center"
+            }
+          ],
+          "spacing": "none",
+          "paddingAll": "0px",
+          "backgroundColor": "#1F3A34",
+          "height": "26px",
+          "justifyContent": "center"
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "3 / 7",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#66766F",
+              "wrap": false,
+              "margin": "none",
+              "align": "center"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://coco.cardtaiwan.com/img/icon-line-w1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "LINE 諮詢",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#FFFFFF",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#4E7169",
+                    "endColor": "#22433B"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#63827B",
+                  "action": {
+                    "type": "uri",
+                    "label": "LINE 諮詢",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=line&u=https%3A%2F%2Fline.me%2FR%2Fti%2Fp%2F%40beamlink"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://coco.cardtaiwan.com/img/icon-web-w1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "房價行情",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#FFFFFF",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#435A54",
+                    "endColor": "#182D29"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#596D69",
+                  "action": {
+                    "type": "uri",
+                    "label": "房價行情",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=market&u=https%3A%2F%2Fcoco.cardtaiwan.com%2F%3Fgo%3Dmarket%23market"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://coco.cardtaiwan.com/img/icon-tel-w2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "打電話",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#FFFFFF",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#435A54",
+                    "endColor": "#182D29"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#596D69",
+                  "action": {
+                    "type": "uri",
+                    "label": "打電話",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=tel&u=tel%3A%2B886953793963"
+                  }
+                }
+              ],
+              "spacing": "sm"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://coco.cardtaiwan.com/img/icon-share-w1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "分享名片",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#FFFFFF",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#4E7169",
+                    "endColor": "#22433B"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#63827B",
+                  "action": {
+                    "type": "uri",
+                    "label": "分享名片",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=coco&src=https%3A%2F%2Fcoco.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-04-01&v=2026-12-04-01#share=1&c=coco&src=https%3A%2F%2Fcoco.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-04-01"
+                  }
+                }
+              ],
+              "spacing": "none",
+              "margin": "sm"
+            }
+          ],
+          "spacing": "sm",
+          "paddingAll": "10px"
+        },
+        "hero": {
+          "type": "image",
+          "url": "https://coco.cardtaiwan.com/img/card3-92722b44.jpg",
+          "size": "full",
+          "aspectRatio": "3:4",
+          "aspectMode": "cover",
+          "action": {
+            "type": "uri",
+            "label": "開啟名片",
+            "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=page&u=https%3A%2F%2Fliff.line.me%2F2011946176-bWaAh11u"
+          }
+        }
+      },
+      {
+        "type": "bubble",
+        "size": "mega",
+        "styles": {
+          "body": {
+            "backgroundColor": "#1F3A34"
+          },
+          "footer": {
+            "backgroundColor": "#F7F0E6"
+          }
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "創業 15 年・5,000+ 場講座・25 萬+ 受眾",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#A3B5AE",
+              "wrap": false,
+              "margin": "none",
+              "align": "center",
+              "gravity": "center"
+            }
+          ],
+          "spacing": "none",
+          "paddingAll": "0px",
+          "backgroundColor": "#1F3A34",
+          "height": "26px",
+          "justifyContent": "center"
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "4 / 7",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#66766F",
+              "wrap": false,
+              "margin": "none",
+              "align": "center"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://coco.cardtaiwan.com/img/icon-line-w1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "LINE 諮詢",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#FFFFFF",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#4E7169",
+                    "endColor": "#22433B"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#63827B",
+                  "action": {
+                    "type": "uri",
+                    "label": "LINE 諮詢",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=line&u=https%3A%2F%2Fline.me%2FR%2Fti%2Fp%2F%40beamlink"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://coco.cardtaiwan.com/img/icon-web-w1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "房價行情",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#FFFFFF",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#435A54",
+                    "endColor": "#182D29"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#596D69",
+                  "action": {
+                    "type": "uri",
+                    "label": "房價行情",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=market&u=https%3A%2F%2Fcoco.cardtaiwan.com%2F%3Fgo%3Dmarket%23market"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://coco.cardtaiwan.com/img/icon-tel-w2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "打電話",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#FFFFFF",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#435A54",
+                    "endColor": "#182D29"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#596D69",
+                  "action": {
+                    "type": "uri",
+                    "label": "打電話",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=tel&u=tel%3A%2B886953793963"
+                  }
+                }
+              ],
+              "spacing": "sm"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://coco.cardtaiwan.com/img/icon-share-w1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "分享名片",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#FFFFFF",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#4E7169",
+                    "endColor": "#22433B"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#63827B",
+                  "action": {
+                    "type": "uri",
+                    "label": "分享名片",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=coco&src=https%3A%2F%2Fcoco.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-04-01&v=2026-12-04-01#share=1&c=coco&src=https%3A%2F%2Fcoco.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-04-01"
+                  }
+                }
+              ],
+              "spacing": "none",
+              "margin": "sm"
+            }
+          ],
+          "spacing": "sm",
+          "paddingAll": "10px"
+        },
+        "hero": {
+          "type": "image",
+          "url": "https://coco.cardtaiwan.com/img/card4-14440955.jpg",
+          "size": "full",
+          "aspectRatio": "3:4",
+          "aspectMode": "cover",
+          "action": {
+            "type": "uri",
+            "label": "開啟名片",
+            "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=page&u=https%3A%2F%2Fliff.line.me%2F2011946176-bWaAh11u"
+          }
+        }
+      },
+      {
+        "type": "bubble",
+        "size": "mega",
+        "styles": {
+          "body": {
+            "backgroundColor": "#1F3A34"
+          },
+          "footer": {
+            "backgroundColor": "#F7F0E6"
+          }
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "團結力量大，知識創造財富。房產決策我們一起看。",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#A3B5AE",
+              "wrap": false,
+              "margin": "none",
+              "align": "center",
+              "gravity": "center"
+            }
+          ],
+          "spacing": "none",
+          "paddingAll": "0px",
+          "backgroundColor": "#1F3A34",
+          "height": "26px",
+          "justifyContent": "center"
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "5 / 7",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#66766F",
+              "wrap": false,
+              "margin": "none",
+              "align": "center"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://coco.cardtaiwan.com/img/icon-line-w1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "LINE 諮詢",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#FFFFFF",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#4E7169",
+                    "endColor": "#22433B"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#63827B",
+                  "action": {
+                    "type": "uri",
+                    "label": "LINE 諮詢",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=line&u=https%3A%2F%2Fline.me%2FR%2Fti%2Fp%2F%40beamlink"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://coco.cardtaiwan.com/img/icon-web-w1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "房價行情",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#FFFFFF",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#435A54",
+                    "endColor": "#182D29"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#596D69",
+                  "action": {
+                    "type": "uri",
+                    "label": "房價行情",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=market&u=https%3A%2F%2Fcoco.cardtaiwan.com%2F%3Fgo%3Dmarket%23market"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://coco.cardtaiwan.com/img/icon-tel-w2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "打電話",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#FFFFFF",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#435A54",
+                    "endColor": "#182D29"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#596D69",
+                  "action": {
+                    "type": "uri",
+                    "label": "打電話",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=tel&u=tel%3A%2B886953793963"
+                  }
+                }
+              ],
+              "spacing": "sm"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://coco.cardtaiwan.com/img/icon-share-w1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "分享名片",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#FFFFFF",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#4E7169",
+                    "endColor": "#22433B"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#63827B",
+                  "action": {
+                    "type": "uri",
+                    "label": "分享名片",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=coco&src=https%3A%2F%2Fcoco.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-04-01&v=2026-12-04-01#share=1&c=coco&src=https%3A%2F%2Fcoco.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-04-01"
+                  }
+                }
+              ],
+              "spacing": "none",
+              "margin": "sm"
+            }
+          ],
+          "spacing": "sm",
+          "paddingAll": "10px"
+        },
+        "hero": {
+          "type": "image",
+          "url": "https://coco.cardtaiwan.com/img/card5-a4d2883e.jpg",
+          "size": "full",
+          "aspectRatio": "3:4",
+          "aspectMode": "cover",
+          "action": {
+            "type": "uri",
+            "label": "開啟名片",
+            "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=page&u=https%3A%2F%2Fliff.line.me%2F2011946176-bWaAh11u"
+          }
+        }
+      },
+      {
+        "type": "bubble",
+        "size": "mega",
+        "styles": {
+          "body": {
+            "backgroundColor": "#1F3A34"
+          },
+          "footer": {
+            "backgroundColor": "#F7F0E6"
+          }
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "BeamLink Club 台北會員總部／台中分部",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#A3B5AE",
+              "wrap": false,
+              "align": "center",
+              "gravity": "center"
+            }
+          ],
+          "spacing": "none",
+          "paddingAll": "0px",
+          "backgroundColor": "#1F3A34",
+          "height": "26px",
+          "justifyContent": "center"
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "6 / 7",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#66766F",
+              "wrap": false,
+              "margin": "none",
+              "align": "center"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://coco.cardtaiwan.com/img/icon-line-w1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "LINE 諮詢",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#FFFFFF",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#4E7169",
+                    "endColor": "#22433B"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#63827B",
+                  "action": {
+                    "type": "uri",
+                    "label": "LINE 諮詢",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=line&u=https%3A%2F%2Fline.me%2FR%2Fti%2Fp%2F%40beamlink"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://coco.cardtaiwan.com/img/icon-web-w1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "房價行情",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#FFFFFF",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#435A54",
+                    "endColor": "#182D29"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#596D69",
+                  "action": {
+                    "type": "uri",
+                    "label": "房價行情",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=market&u=https%3A%2F%2Fcoco.cardtaiwan.com%2F%3Fgo%3Dmarket%23market"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://coco.cardtaiwan.com/img/icon-tel-w2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "打電話",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#FFFFFF",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#435A54",
+                    "endColor": "#182D29"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#596D69",
+                  "action": {
+                    "type": "uri",
+                    "label": "打電話",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=tel&u=tel%3A%2B886953793963"
+                  }
+                }
+              ],
+              "spacing": "sm"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://coco.cardtaiwan.com/img/icon-share-w1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "分享名片",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#FFFFFF",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#4E7169",
+                    "endColor": "#22433B"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#63827B",
+                  "action": {
+                    "type": "uri",
+                    "label": "分享名片",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=coco&src=https%3A%2F%2Fcoco.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-04-01&v=2026-12-04-01#share=1&c=coco&src=https%3A%2F%2Fcoco.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-04-01"
+                  }
+                }
+              ],
+              "spacing": "none",
+              "margin": "sm"
+            }
+          ],
+          "spacing": "sm",
+          "paddingAll": "10px"
+        },
+        "hero": {
+          "type": "image",
+          "url": "https://coco.cardtaiwan.com/img/card6-e22a867b.jpg",
+          "size": "full",
+          "aspectRatio": "3:4",
+          "aspectMode": "cover",
+          "action": {
+            "type": "uri",
+            "label": "了解服務內容",
+            "uri": "https://coco.cardtaiwan.com/?go=service#service"
+          }
+        }
+      },
+      {
+        "type": "bubble",
+        "size": "mega",
+        "styles": {
+          "body": {
+            "backgroundColor": "#F7F0E6"
+          },
+          "footer": {
+            "backgroundColor": "#FFFFFF"
+          }
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "讓我們聊聊你的下一步",
+              "size": "xl",
+              "weight": "bold",
+              "color": "#1F3A34",
+              "wrap": true,
+              "margin": "none"
+            },
+            {
+              "type": "text",
+              "text": "買房、換屋、置產、裝修，都歡迎先聊聊",
+              "size": "xs",
+              "weight": "bold",
+              "color": "#8A6A2F",
+              "wrap": true,
+              "margin": "xs"
+            },
+            {
+              "type": "box",
+              "layout": "vertical",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "horizontal",
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "📞",
+                      "size": "lg",
+                      "weight": "regular",
+                      "color": "#D9B98C",
+                      "wrap": false,
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "0953-793-963",
+                      "size": "sm",
+                      "weight": "bold",
+                      "color": "#FFFFFF",
+                      "wrap": true,
+                      "flex": 8
+                    }
+                  ],
+                  "spacing": "sm",
+                  "margin": "none"
+                },
+                {
+                  "type": "separator",
+                  "margin": "lg",
+                  "color": "#42544E"
+                },
+                {
+                  "type": "box",
+                  "layout": "horizontal",
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "💬",
+                      "size": "lg",
+                      "weight": "regular",
+                      "color": "#D9B98C",
+                      "wrap": false,
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "@beamlink（官方 LINE）",
+                      "size": "sm",
+                      "weight": "bold",
+                      "color": "#FFFFFF",
+                      "wrap": true,
+                      "flex": 8
+                    }
+                  ],
+                  "spacing": "sm",
+                  "margin": "none"
+                },
+                {
+                  "type": "separator",
+                  "margin": "lg",
+                  "color": "#42544E"
+                },
+                {
+                  "type": "box",
+                  "layout": "horizontal",
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "✉️",
+                      "size": "lg",
+                      "weight": "regular",
+                      "color": "#D9B98C",
+                      "wrap": false,
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "service@beamlinkclub.com",
+                      "size": "sm",
+                      "weight": "regular",
+                      "color": "#FFFFFF",
+                      "wrap": true,
+                      "flex": 8
+                    }
+                  ],
+                  "spacing": "sm",
+                  "margin": "none"
+                },
+                {
+                  "type": "separator",
+                  "margin": "lg",
+                  "color": "#42544E"
+                },
+                {
+                  "type": "box",
+                  "layout": "horizontal",
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "📍",
+                      "size": "lg",
+                      "weight": "regular",
+                      "color": "#D9B98C",
+                      "wrap": false,
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "台北總部 信義區松勤街86號4樓",
+                      "size": "sm",
+                      "weight": "regular",
+                      "color": "#FFFFFF",
+                      "wrap": true,
+                      "flex": 8
+                    }
+                  ],
+                  "spacing": "sm",
+                  "margin": "none"
+                },
+                {
+                  "type": "separator",
+                  "margin": "lg",
+                  "color": "#42544E"
+                },
+                {
+                  "type": "box",
+                  "layout": "horizontal",
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "🏙️",
+                      "size": "lg",
+                      "weight": "regular",
+                      "color": "#D9B98C",
+                      "wrap": false,
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "台中分部 南屯區河南路四段267號",
+                      "size": "sm",
+                      "weight": "regular",
+                      "color": "#FFFFFF",
+                      "wrap": true,
+                      "flex": 8
+                    }
+                  ],
+                  "spacing": "sm",
+                  "margin": "none"
+                },
+                {
+                  "type": "separator",
+                  "margin": "lg",
+                  "color": "#42544E"
+                },
+                {
+                  "type": "box",
+                  "layout": "horizontal",
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "🌏",
+                      "size": "lg",
+                      "weight": "regular",
+                      "color": "#D9B98C",
+                      "wrap": false,
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "香港 中環花園道33號12樓",
+                      "size": "sm",
+                      "weight": "regular",
+                      "color": "#FFFFFF",
+                      "wrap": true,
+                      "flex": 8
+                    }
+                  ],
+                  "spacing": "sm",
+                  "margin": "none"
+                }
+              ],
+              "spacing": "none",
+              "margin": "md",
+              "paddingAll": "14px",
+              "backgroundColor": "#1F3A34",
+              "cornerRadius": "20px"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://coco.cardtaiwan.com/img/icon-map-w1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "導航到門市",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#FFFFFF",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#4E7169",
+                    "endColor": "#22433B"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#63827B",
+                  "action": {
+                    "type": "uri",
+                    "label": "導航到門市",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=map&u=https%3A%2F%2Fwww.google.com%2Fmaps%2Fsearch%2F%3Fapi%3D1%26query%3DBeamLink%2520Club%2520%25E5%258F%25B0%25E5%258C%2597%25E6%259C%2583%25E5%2593%25A1%25E7%25B8%25BD%25E9%2583%25A8%2520%25E5%258F%25B0%25E5%258C%2597%25E5%25B8%2582%25E4%25BF%25A1%25E7%25BE%25A9%25E5%258D%2580%25E6%259D%25BE%25E5%258B%25A4%25E8%25A1%259786%25E8%2599%259F4%25E6%25A8%2593"
+                  }
+                }
+              ],
+              "spacing": "none",
+              "margin": "md"
+            }
+          ],
+          "spacing": "lg",
+          "paddingAll": "16px",
+          "backgroundColor": "#F7F0E6"
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "7 / 7",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#66766F",
+              "wrap": false,
+              "margin": "none",
+              "align": "center"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://coco.cardtaiwan.com/img/icon-line-w1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "LINE 諮詢",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#FFFFFF",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#4E7169",
+                    "endColor": "#22433B"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#63827B",
+                  "action": {
+                    "type": "uri",
+                    "label": "LINE 諮詢",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=line&u=https%3A%2F%2Fline.me%2FR%2Fti%2Fp%2F%40beamlink"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://coco.cardtaiwan.com/img/icon-web-w1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "房價行情",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#FFFFFF",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#435A54",
+                    "endColor": "#182D29"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#596D69",
+                  "action": {
+                    "type": "uri",
+                    "label": "房價行情",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=market&u=https%3A%2F%2Fcoco.cardtaiwan.com%2F%3Fgo%3Dmarket%23market"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://coco.cardtaiwan.com/img/icon-tel-w2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "打電話",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#FFFFFF",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#435A54",
+                    "endColor": "#182D29"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#596D69",
+                  "action": {
+                    "type": "uri",
+                    "label": "打電話",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=tel&u=tel%3A%2B886953793963"
+                  }
+                }
+              ],
+              "spacing": "sm"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://coco.cardtaiwan.com/img/icon-share-w1.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "分享名片",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#FFFFFF",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#4E7169",
+                    "endColor": "#22433B"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#63827B",
+                  "action": {
+                    "type": "uri",
+                    "label": "分享名片",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=coco&src=https%3A%2F%2Fcoco.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-04-01&v=2026-12-04-01#share=1&c=coco&src=https%3A%2F%2Fcoco.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-04-01"
+                  }
+                }
+              ],
+              "spacing": "none",
+              "margin": "sm"
+            }
+          ],
+          "spacing": "sm",
+          "paddingAll": "10px"
+        }
+      }
+    ]
+  }
+}

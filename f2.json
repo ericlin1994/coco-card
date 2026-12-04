@@ -1,0 +1,513 @@
+{
+  "type": "flex",
+  "altText": "F2 有圖版",
+  "contents": {
+    "type": "carousel",
+    "contents": [
+      {
+        "type": "bubble",
+        "styles": {
+          "body": {
+            "backgroundColor": "#1F3A34"
+          }
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "楊可可 Coco Yang",
+              "size": "sm",
+              "weight": "bold",
+              "color": "#FFFFFF",
+              "wrap": true,
+              "margin": "none"
+            },
+            {
+              "type": "text",
+              "text": "· 楊可可 Coco Yang｜BeamLink Club 房產俱樂部 台中分部 房產顧問\n· 整合全台房產產業鏈\n· 打造高淨值人脈圈",
+              "size": "xs",
+              "weight": "regular",
+              "color": "#A3B5AE",
+              "wrap": true,
+              "margin": "xs"
+            }
+          ],
+          "spacing": "none"
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "box",
+              "layout": "vertical",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "LINE 諮詢",
+                  "size": "xs",
+                  "weight": "bold",
+                  "color": "#FFFFFF",
+                  "wrap": false,
+                  "align": "center"
+                }
+              ],
+              "spacing": "md",
+              "paddingAll": "12px",
+              "backgroundColor": "#D9B98C",
+              "cornerRadius": "100px",
+              "action": {
+                "type": "uri",
+                "label": "LINE 諮詢",
+                "uri": "https://line.me/R/ti/p/@beamlink"
+              }
+            }
+          ],
+          "spacing": "none",
+          "paddingAll": "12px",
+          "backgroundColor": "#1F3A34"
+        },
+        "hero": {
+          "type": "image",
+          "url": "https://coco.cardtaiwan.com/img/card1-61c0c5c7.jpg",
+          "size": "full",
+          "aspectRatio": "3:4",
+          "aspectMode": "cover"
+        }
+      },
+      {
+        "type": "bubble",
+        "styles": {
+          "body": {
+            "backgroundColor": "#1F3A34"
+          }
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "我們專為誰服務",
+              "size": "sm",
+              "weight": "bold",
+              "color": "#FFFFFF",
+              "wrap": true,
+              "margin": "none"
+            },
+            {
+              "type": "text",
+              "text": "· 我們專為誰服務\n· 想買房，卻不知道哪裡還有成長空間\n· 預售屋資訊不透明，拿不到潛銷價\n· 貸款成數與資金缺口，算不清楚\n· 買了房，裝修、代書、銀行要一家一家找\n· 想布局海外，不知道從哪裡開始\n· 手上有多間房，不知道怎麼配置才安全",
+              "size": "xs",
+              "weight": "regular",
+              "color": "#A3B5AE",
+              "wrap": true,
+              "margin": "xs"
+            }
+          ],
+          "spacing": "none"
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "box",
+              "layout": "vertical",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "LINE 諮詢",
+                  "size": "xs",
+                  "weight": "bold",
+                  "color": "#FFFFFF",
+                  "wrap": false,
+                  "align": "center"
+                }
+              ],
+              "spacing": "md",
+              "paddingAll": "12px",
+              "backgroundColor": "#D9B98C",
+              "cornerRadius": "100px",
+              "action": {
+                "type": "uri",
+                "label": "LINE 諮詢",
+                "uri": "https://line.me/R/ti/p/@beamlink"
+              }
+            }
+          ],
+          "spacing": "none",
+          "paddingAll": "12px",
+          "backgroundColor": "#1F3A34"
+        },
+        "hero": {
+          "type": "image",
+          "url": "https://coco.cardtaiwan.com/img/card2-5c98d788.jpg",
+          "size": "full",
+          "aspectRatio": "3:4",
+          "aspectMode": "cover"
+        }
+      },
+      {
+        "type": "bubble",
+        "styles": {
+          "body": {
+            "backgroundColor": "#1F3A34"
+          }
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "我們能為你做什麼",
+              "size": "sm",
+              "weight": "bold",
+              "color": "#FFFFFF",
+              "wrap": true,
+              "margin": "none"
+            },
+            {
+              "type": "text",
+              "text": "· 我們能為你做什麼\n· 房產策略諮詢：區域、產品、資金一次講清楚。\n· 潛銷與團購物件：預售屋、新成屋優惠價媒合。\n· 房產從 0 到 1：課程與專業人才交流。\n· 裝修與資金一條龍：工程、設計、銀行整合。",
+              "size": "xs",
+              "weight": "regular",
+              "color": "#A3B5AE",
+              "wrap": true,
+              "margin": "xs"
+            }
+          ],
+          "spacing": "none"
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "box",
+              "layout": "vertical",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "LINE 諮詢",
+                  "size": "xs",
+                  "weight": "bold",
+                  "color": "#FFFFFF",
+                  "wrap": false,
+                  "align": "center"
+                }
+              ],
+              "spacing": "md",
+              "paddingAll": "12px",
+              "backgroundColor": "#D9B98C",
+              "cornerRadius": "100px",
+              "action": {
+                "type": "uri",
+                "label": "LINE 諮詢",
+                "uri": "https://line.me/R/ti/p/@beamlink"
+              }
+            }
+          ],
+          "spacing": "none",
+          "paddingAll": "12px",
+          "backgroundColor": "#1F3A34"
+        },
+        "hero": {
+          "type": "image",
+          "url": "https://coco.cardtaiwan.com/img/card3-92722b44.jpg",
+          "size": "full",
+          "aspectRatio": "3:4",
+          "aspectMode": "cover"
+        }
+      },
+      {
+        "type": "bubble",
+        "styles": {
+          "body": {
+            "backgroundColor": "#1F3A34"
+          }
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "為什麼選擇我們？",
+              "size": "sm",
+              "weight": "bold",
+              "color": "#FFFFFF",
+              "wrap": true,
+              "margin": "none"
+            },
+            {
+              "type": "text",
+              "text": "· 為什麼選擇我們？\n· 創業 15 年，房產與財商實戰\n· 5,000+ 場財商講座、25 萬+ 受眾\n· 協助超過 50,000 人解決財務問題",
+              "size": "xs",
+              "weight": "regular",
+              "color": "#A3B5AE",
+              "wrap": true,
+              "margin": "xs"
+            }
+          ],
+          "spacing": "none"
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "box",
+              "layout": "vertical",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "LINE 諮詢",
+                  "size": "xs",
+                  "weight": "bold",
+                  "color": "#FFFFFF",
+                  "wrap": false,
+                  "align": "center"
+                }
+              ],
+              "spacing": "md",
+              "paddingAll": "12px",
+              "backgroundColor": "#D9B98C",
+              "cornerRadius": "100px",
+              "action": {
+                "type": "uri",
+                "label": "LINE 諮詢",
+                "uri": "https://line.me/R/ti/p/@beamlink"
+              }
+            }
+          ],
+          "spacing": "none",
+          "paddingAll": "12px",
+          "backgroundColor": "#1F3A34"
+        },
+        "hero": {
+          "type": "image",
+          "url": "https://coco.cardtaiwan.com/img/card4-14440955.jpg",
+          "size": "full",
+          "aspectRatio": "3:4",
+          "aspectMode": "cover"
+        }
+      },
+      {
+        "type": "bubble",
+        "styles": {
+          "body": {
+            "backgroundColor": "#1F3A34"
+          }
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "從認識到交屋，五步說清楚",
+              "size": "sm",
+              "weight": "bold",
+              "color": "#FFFFFF",
+              "wrap": true,
+              "margin": "none"
+            },
+            {
+              "type": "text",
+              "text": "· 從認識到交屋，五步說清楚\n· 需求訪談：了解目標、資金與時間表。\n· 策略定位：從區域、產品到貸款條件先算清楚。\n· 物件媒合：預售、新成屋、潛銷與團購物件。\n· 議價簽約：合約、費用與交易安全把關。\n· 交屋售後：裝修、代書、資金需求繼續找得到人。",
+              "size": "xs",
+              "weight": "regular",
+              "color": "#A3B5AE",
+              "wrap": true,
+              "margin": "xs"
+            }
+          ],
+          "spacing": "none"
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "box",
+              "layout": "vertical",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "LINE 諮詢",
+                  "size": "xs",
+                  "weight": "bold",
+                  "color": "#FFFFFF",
+                  "wrap": false,
+                  "align": "center"
+                }
+              ],
+              "spacing": "md",
+              "paddingAll": "12px",
+              "backgroundColor": "#D9B98C",
+              "cornerRadius": "100px",
+              "action": {
+                "type": "uri",
+                "label": "LINE 諮詢",
+                "uri": "https://line.me/R/ti/p/@beamlink"
+              }
+            }
+          ],
+          "spacing": "none",
+          "paddingAll": "12px",
+          "backgroundColor": "#1F3A34"
+        },
+        "hero": {
+          "type": "image",
+          "url": "https://coco.cardtaiwan.com/img/card5-a4d2883e.jpg",
+          "size": "full",
+          "aspectRatio": "3:4",
+          "aspectMode": "cover"
+        }
+      },
+      {
+        "type": "bubble",
+        "styles": {
+          "body": {
+            "backgroundColor": "#1F3A34"
+          }
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "服務項目",
+              "size": "sm",
+              "weight": "bold",
+              "color": "#FFFFFF",
+              "wrap": true,
+              "margin": "none"
+            },
+            {
+              "type": "text",
+              "text": "· 服務項目\n· 講座邀約：財商與房產實戰分享，累計 5,000+ 場。\n· 工程資源對接：裝修工程、設計諮詢、銀行整合。\n· 資金與貸款評估：自備款、成數、寬限期，陪你算清楚。",
+              "size": "xs",
+              "weight": "regular",
+              "color": "#A3B5AE",
+              "wrap": true,
+              "margin": "xs"
+            }
+          ],
+          "spacing": "none"
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "box",
+              "layout": "vertical",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "LINE 諮詢",
+                  "size": "xs",
+                  "weight": "bold",
+                  "color": "#FFFFFF",
+                  "wrap": false,
+                  "align": "center"
+                }
+              ],
+              "spacing": "md",
+              "paddingAll": "12px",
+              "backgroundColor": "#D9B98C",
+              "cornerRadius": "100px",
+              "action": {
+                "type": "uri",
+                "label": "LINE 諮詢",
+                "uri": "https://line.me/R/ti/p/@beamlink"
+              }
+            }
+          ],
+          "spacing": "none",
+          "paddingAll": "12px",
+          "backgroundColor": "#1F3A34"
+        },
+        "hero": {
+          "type": "image",
+          "url": "https://coco.cardtaiwan.com/img/card6-e22a867b.jpg",
+          "size": "full",
+          "aspectRatio": "3:4",
+          "aspectMode": "cover"
+        }
+      },
+      {
+        "type": "bubble",
+        "styles": {
+          "body": {
+            "backgroundColor": "#1F3A34"
+          }
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "讓我們聊聊你的下一步",
+              "size": "sm",
+              "weight": "bold",
+              "color": "#FFFFFF",
+              "wrap": true,
+              "margin": "none"
+            },
+            {
+              "type": "text",
+              "text": "· 讓我們聊聊你的下一步\n· 電話 0953-793-963\n· 官方 LINE @beamlink\n· 台北總部 信義區松勤街86號4樓\n· 台中分部 南屯區河南路四段267號",
+              "size": "xs",
+              "weight": "regular",
+              "color": "#A3B5AE",
+              "wrap": true,
+              "margin": "xs"
+            }
+          ],
+          "spacing": "none"
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "box",
+              "layout": "vertical",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "LINE 諮詢",
+                  "size": "xs",
+                  "weight": "bold",
+                  "color": "#FFFFFF",
+                  "wrap": false,
+                  "align": "center"
+                }
+              ],
+              "spacing": "md",
+              "paddingAll": "12px",
+              "backgroundColor": "#D9B98C",
+              "cornerRadius": "100px",
+              "action": {
+                "type": "uri",
+                "label": "LINE 諮詢",
+                "uri": "https://line.me/R/ti/p/@beamlink"
+              }
+            }
+          ],
+          "spacing": "none",
+          "paddingAll": "12px",
+          "backgroundColor": "#1F3A34"
+        }
+      }
+    ]
+  }
+}
