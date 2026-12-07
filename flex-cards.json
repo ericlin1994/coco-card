@@ -1,6 +1,6 @@
 {
   "type": "flex",
-  "altText": "楊可可 Coco Yang｜BeamLink Club 房產俱樂部 台中分部 房產顧問 電子名片",
+  "altText": "楊雅鈞 COCO YANG｜BeamLink Club 房產俱樂部 執行長特助 電子名片",
   "contents": {
     "type": "carousel",
     "contents": [
@@ -92,7 +92,7 @@
                   "action": {
                     "type": "uri",
                     "label": "LINE 諮詢",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=line&u=https%3A%2F%2Fline.me%2FR%2Fti%2Fp%2F%40beamlink"
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=line&u=https%3A%2F%2Fline.me%2Fti%2Fp%2F~zx4083231"
                   }
                 },
                 {
@@ -109,7 +109,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "房價行情",
+                      "text": "建案專區",
                       "size": "xxs",
                       "weight": "bold",
                       "color": "#FFFFFF",
@@ -131,8 +131,8 @@
                   "borderColor": "#596D69",
                   "action": {
                     "type": "uri",
-                    "label": "房價行情",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=market&u=https%3A%2F%2Fcoco.cardtaiwan.com%2F%3Fgo%3Dmarket%23market"
+                    "label": "建案專區",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=projects&u=https%3A%2F%2Fcoco.cardtaiwan.com%2F%3Fgo%3Dprojects%23projects"
                   }
                 },
                 {
@@ -172,7 +172,7 @@
                   "action": {
                     "type": "uri",
                     "label": "打電話",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=tel&u=tel%3A%2B886953793963"
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=tel&u=tel%3A%2B886983870099"
                   }
                 }
               ],
@@ -219,7 +219,7 @@
                   "action": {
                     "type": "uri",
                     "label": "分享名片",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=coco&src=https%3A%2F%2Fcoco.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-04-01&v=2026-12-04-01#share=1&c=coco&src=https%3A%2F%2Fcoco.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-04-01"
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=coco&src=https%3A%2F%2Fcoco.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-07-01&v=2026-12-07-01#share=1&c=coco&src=https%3A%2F%2Fcoco.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-07-01"
                   }
                 }
               ],
@@ -232,7 +232,7 @@
         },
         "hero": {
           "type": "image",
-          "url": "https://coco.cardtaiwan.com/img/card1-61c0c5c7.jpg",
+          "url": "https://coco.cardtaiwan.com/img/card1-ef8291b5.jpg",
           "size": "full",
           "aspectRatio": "3:4",
           "aspectMode": "cover",
@@ -331,7 +331,7 @@
                   "action": {
                     "type": "uri",
                     "label": "LINE 諮詢",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=line&u=https%3A%2F%2Fline.me%2FR%2Fti%2Fp%2F%40beamlink"
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=line&u=https%3A%2F%2Fline.me%2Fti%2Fp%2F~zx4083231"
                   }
                 },
                 {
@@ -348,7 +348,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "房價行情",
+                      "text": "建案專區",
                       "size": "xxs",
                       "weight": "bold",
                       "color": "#FFFFFF",
@@ -370,8 +370,8 @@
                   "borderColor": "#596D69",
                   "action": {
                     "type": "uri",
-                    "label": "房價行情",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=market&u=https%3A%2F%2Fcoco.cardtaiwan.com%2F%3Fgo%3Dmarket%23market"
+                    "label": "建案專區",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=projects&u=https%3A%2F%2Fcoco.cardtaiwan.com%2F%3Fgo%3Dprojects%23projects"
                   }
                 },
                 {
@@ -411,7 +411,7 @@
                   "action": {
                     "type": "uri",
                     "label": "打電話",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=tel&u=tel%3A%2B886953793963"
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=tel&u=tel%3A%2B886983870099"
                   }
                 }
               ],
@@ -458,7 +458,7 @@
                   "action": {
                     "type": "uri",
                     "label": "分享名片",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=coco&src=https%3A%2F%2Fcoco.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-04-01&v=2026-12-04-01#share=1&c=coco&src=https%3A%2F%2Fcoco.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-04-01"
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=coco&src=https%3A%2F%2Fcoco.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-07-01&v=2026-12-07-01#share=1&c=coco&src=https%3A%2F%2Fcoco.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-07-01"
                   }
                 }
               ],
@@ -499,7 +499,7 @@
           "contents": [
             {
               "type": "text",
-              "text": "房價行情・潛銷物件・房產課程・裝修資金一條龍",
+              "text": "俱樂部會員・潛銷物件・房產課程・裝修整合",
               "size": "xxs",
               "weight": "regular",
               "color": "#A3B5AE",
@@ -570,7 +570,7 @@
                   "action": {
                     "type": "uri",
                     "label": "LINE 諮詢",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=line&u=https%3A%2F%2Fline.me%2FR%2Fti%2Fp%2F%40beamlink"
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=line&u=https%3A%2F%2Fline.me%2Fti%2Fp%2F~zx4083231"
                   }
                 },
                 {
@@ -587,7 +587,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "房價行情",
+                      "text": "建案專區",
                       "size": "xxs",
                       "weight": "bold",
                       "color": "#FFFFFF",
@@ -609,8 +609,8 @@
                   "borderColor": "#596D69",
                   "action": {
                     "type": "uri",
-                    "label": "房價行情",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=market&u=https%3A%2F%2Fcoco.cardtaiwan.com%2F%3Fgo%3Dmarket%23market"
+                    "label": "建案專區",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=projects&u=https%3A%2F%2Fcoco.cardtaiwan.com%2F%3Fgo%3Dprojects%23projects"
                   }
                 },
                 {
@@ -650,7 +650,7 @@
                   "action": {
                     "type": "uri",
                     "label": "打電話",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=tel&u=tel%3A%2B886953793963"
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=tel&u=tel%3A%2B886983870099"
                   }
                 }
               ],
@@ -697,7 +697,7 @@
                   "action": {
                     "type": "uri",
                     "label": "分享名片",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=coco&src=https%3A%2F%2Fcoco.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-04-01&v=2026-12-04-01#share=1&c=coco&src=https%3A%2F%2Fcoco.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-04-01"
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=coco&src=https%3A%2F%2Fcoco.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-07-01&v=2026-12-07-01#share=1&c=coco&src=https%3A%2F%2Fcoco.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-07-01"
                   }
                 }
               ],
@@ -710,7 +710,7 @@
         },
         "hero": {
           "type": "image",
-          "url": "https://coco.cardtaiwan.com/img/card3-92722b44.jpg",
+          "url": "https://coco.cardtaiwan.com/img/card3-107b68fb.jpg",
           "size": "full",
           "aspectRatio": "3:4",
           "aspectMode": "cover",
@@ -738,7 +738,7 @@
           "contents": [
             {
               "type": "text",
-              "text": "創業 15 年・5,000+ 場講座・25 萬+ 受眾",
+              "text": "5,100+ 場講座・255,000+ 受眾・400+ 位會員",
               "size": "xxs",
               "weight": "regular",
               "color": "#A3B5AE",
@@ -809,7 +809,7 @@
                   "action": {
                     "type": "uri",
                     "label": "LINE 諮詢",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=line&u=https%3A%2F%2Fline.me%2FR%2Fti%2Fp%2F%40beamlink"
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=line&u=https%3A%2F%2Fline.me%2Fti%2Fp%2F~zx4083231"
                   }
                 },
                 {
@@ -826,7 +826,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "房價行情",
+                      "text": "建案專區",
                       "size": "xxs",
                       "weight": "bold",
                       "color": "#FFFFFF",
@@ -848,8 +848,8 @@
                   "borderColor": "#596D69",
                   "action": {
                     "type": "uri",
-                    "label": "房價行情",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=market&u=https%3A%2F%2Fcoco.cardtaiwan.com%2F%3Fgo%3Dmarket%23market"
+                    "label": "建案專區",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=projects&u=https%3A%2F%2Fcoco.cardtaiwan.com%2F%3Fgo%3Dprojects%23projects"
                   }
                 },
                 {
@@ -889,7 +889,7 @@
                   "action": {
                     "type": "uri",
                     "label": "打電話",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=tel&u=tel%3A%2B886953793963"
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=tel&u=tel%3A%2B886983870099"
                   }
                 }
               ],
@@ -936,7 +936,7 @@
                   "action": {
                     "type": "uri",
                     "label": "分享名片",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=coco&src=https%3A%2F%2Fcoco.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-04-01&v=2026-12-04-01#share=1&c=coco&src=https%3A%2F%2Fcoco.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-04-01"
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=coco&src=https%3A%2F%2Fcoco.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-07-01&v=2026-12-07-01#share=1&c=coco&src=https%3A%2F%2Fcoco.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-07-01"
                   }
                 }
               ],
@@ -949,7 +949,7 @@
         },
         "hero": {
           "type": "image",
-          "url": "https://coco.cardtaiwan.com/img/card4-14440955.jpg",
+          "url": "https://coco.cardtaiwan.com/img/card4-cde66304.jpg",
           "size": "full",
           "aspectRatio": "3:4",
           "aspectMode": "cover",
@@ -1048,7 +1048,7 @@
                   "action": {
                     "type": "uri",
                     "label": "LINE 諮詢",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=line&u=https%3A%2F%2Fline.me%2FR%2Fti%2Fp%2F%40beamlink"
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=line&u=https%3A%2F%2Fline.me%2Fti%2Fp%2F~zx4083231"
                   }
                 },
                 {
@@ -1065,7 +1065,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "房價行情",
+                      "text": "建案專區",
                       "size": "xxs",
                       "weight": "bold",
                       "color": "#FFFFFF",
@@ -1087,8 +1087,8 @@
                   "borderColor": "#596D69",
                   "action": {
                     "type": "uri",
-                    "label": "房價行情",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=market&u=https%3A%2F%2Fcoco.cardtaiwan.com%2F%3Fgo%3Dmarket%23market"
+                    "label": "建案專區",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=projects&u=https%3A%2F%2Fcoco.cardtaiwan.com%2F%3Fgo%3Dprojects%23projects"
                   }
                 },
                 {
@@ -1128,7 +1128,7 @@
                   "action": {
                     "type": "uri",
                     "label": "打電話",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=tel&u=tel%3A%2B886953793963"
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=tel&u=tel%3A%2B886983870099"
                   }
                 }
               ],
@@ -1175,7 +1175,7 @@
                   "action": {
                     "type": "uri",
                     "label": "分享名片",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=coco&src=https%3A%2F%2Fcoco.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-04-01&v=2026-12-04-01#share=1&c=coco&src=https%3A%2F%2Fcoco.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-04-01"
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=coco&src=https%3A%2F%2Fcoco.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-07-01&v=2026-12-07-01#share=1&c=coco&src=https%3A%2F%2Fcoco.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-07-01"
                   }
                 }
               ],
@@ -1188,7 +1188,7 @@
         },
         "hero": {
           "type": "image",
-          "url": "https://coco.cardtaiwan.com/img/card5-a4d2883e.jpg",
+          "url": "https://coco.cardtaiwan.com/img/card5-d5c9f727.jpg",
           "size": "full",
           "aspectRatio": "3:4",
           "aspectMode": "cover",
@@ -1216,7 +1216,7 @@
           "contents": [
             {
               "type": "text",
-              "text": "BeamLink Club 台北會員總部／台中分部",
+              "text": "台北會員總部／台中會員中心・高雄 Coming Soon",
               "size": "xxs",
               "weight": "regular",
               "color": "#A3B5AE",
@@ -1286,7 +1286,7 @@
                   "action": {
                     "type": "uri",
                     "label": "LINE 諮詢",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=line&u=https%3A%2F%2Fline.me%2FR%2Fti%2Fp%2F%40beamlink"
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=line&u=https%3A%2F%2Fline.me%2Fti%2Fp%2F~zx4083231"
                   }
                 },
                 {
@@ -1303,7 +1303,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "房價行情",
+                      "text": "建案專區",
                       "size": "xxs",
                       "weight": "bold",
                       "color": "#FFFFFF",
@@ -1325,8 +1325,8 @@
                   "borderColor": "#596D69",
                   "action": {
                     "type": "uri",
-                    "label": "房價行情",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=market&u=https%3A%2F%2Fcoco.cardtaiwan.com%2F%3Fgo%3Dmarket%23market"
+                    "label": "建案專區",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=projects&u=https%3A%2F%2Fcoco.cardtaiwan.com%2F%3Fgo%3Dprojects%23projects"
                   }
                 },
                 {
@@ -1366,7 +1366,7 @@
                   "action": {
                     "type": "uri",
                     "label": "打電話",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=tel&u=tel%3A%2B886953793963"
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=tel&u=tel%3A%2B886983870099"
                   }
                 }
               ],
@@ -1413,7 +1413,7 @@
                   "action": {
                     "type": "uri",
                     "label": "分享名片",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=coco&src=https%3A%2F%2Fcoco.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-04-01&v=2026-12-04-01#share=1&c=coco&src=https%3A%2F%2Fcoco.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-04-01"
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=coco&src=https%3A%2F%2Fcoco.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-07-01&v=2026-12-07-01#share=1&c=coco&src=https%3A%2F%2Fcoco.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-07-01"
                   }
                 }
               ],
@@ -1426,7 +1426,7 @@
         },
         "hero": {
           "type": "image",
-          "url": "https://coco.cardtaiwan.com/img/card6-e22a867b.jpg",
+          "url": "https://coco.cardtaiwan.com/img/card6-5039e062.jpg",
           "size": "full",
           "aspectRatio": "3:4",
           "aspectMode": "cover",
@@ -1480,7 +1480,7 @@
                   "contents": [
                     {
                       "type": "text",
-                      "text": "📞",
+                      "text": "📱",
                       "size": "lg",
                       "weight": "regular",
                       "color": "#D9B98C",
@@ -1489,7 +1489,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "0953-793-963",
+                      "text": "手機 0983-870-099",
                       "size": "sm",
                       "weight": "bold",
                       "color": "#FFFFFF",
@@ -1520,7 +1520,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "@beamlink（官方 LINE）",
+                      "text": "LINE ID：zx4083231",
                       "size": "sm",
                       "weight": "bold",
                       "color": "#FFFFFF",
@@ -1551,7 +1551,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "service@beamlinkclub.com",
+                      "text": "via.coco2018@gmail.com",
                       "size": "sm",
                       "weight": "regular",
                       "color": "#FFFFFF",
@@ -1613,7 +1613,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "台中分部 南屯區河南路四段267號",
+                      "text": "台中 南屯區河南路四段267號",
                       "size": "sm",
                       "weight": "regular",
                       "color": "#FFFFFF",
@@ -1770,7 +1770,7 @@
                   "action": {
                     "type": "uri",
                     "label": "LINE 諮詢",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=line&u=https%3A%2F%2Fline.me%2FR%2Fti%2Fp%2F%40beamlink"
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=line&u=https%3A%2F%2Fline.me%2Fti%2Fp%2F~zx4083231"
                   }
                 },
                 {
@@ -1787,7 +1787,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "房價行情",
+                      "text": "建案專區",
                       "size": "xxs",
                       "weight": "bold",
                       "color": "#FFFFFF",
@@ -1809,8 +1809,8 @@
                   "borderColor": "#596D69",
                   "action": {
                     "type": "uri",
-                    "label": "房價行情",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=market&u=https%3A%2F%2Fcoco.cardtaiwan.com%2F%3Fgo%3Dmarket%23market"
+                    "label": "建案專區",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=projects&u=https%3A%2F%2Fcoco.cardtaiwan.com%2F%3Fgo%3Dprojects%23projects"
                   }
                 },
                 {
@@ -1850,7 +1850,7 @@
                   "action": {
                     "type": "uri",
                     "label": "打電話",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=tel&u=tel%3A%2B886953793963"
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=coco&to=tel&u=tel%3A%2B886983870099"
                   }
                 }
               ],
@@ -1897,7 +1897,7 @@
                   "action": {
                     "type": "uri",
                     "label": "分享名片",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=coco&src=https%3A%2F%2Fcoco.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-04-01&v=2026-12-04-01#share=1&c=coco&src=https%3A%2F%2Fcoco.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-04-01"
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=coco&src=https%3A%2F%2Fcoco.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-07-01&v=2026-12-07-01#share=1&c=coco&src=https%3A%2F%2Fcoco.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-07-01"
                   }
                 }
               ],
